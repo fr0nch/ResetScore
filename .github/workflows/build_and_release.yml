@@ -115,6 +115,8 @@ jobs:
 
           jq --arg version "$version" '.version = $version' assets/resetscore.pplugin > build/${{ env.ENTRY_NAME }}.pplugin
 
+          cp assets/resetscore.yml build/resetscore.yml
+
           # Cleanup dev files
           find build/ -type f \( -name "*.exp" -o -name "*.ilk" -o -name "*.lib" -o -name "*.pdb" \) -delete
 

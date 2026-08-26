@@ -28,6 +28,7 @@ if [ "$USE_DOCKER" = "1" ]; then
 fi
 
 MANIFEST="assets/resetscore.pplugin"
+TRANSLATIONS="assets/resetscore.yml"
 RELEASE_MANIFEST=".github/release-please-manifest.json"
 
 NAME=$(jq -r '.name' "$MANIFEST")
@@ -57,6 +58,8 @@ echo "Building $NAME v$VERSION ($MODE)"
 jq --arg version "$VERSION" \
 '.version = $version' "$MANIFEST" > "$OUTDIR/$FILENAME.pplugin"
 
+cp "$TRANSLATIONS" "$OUTDIR/resetscore.yml"
+
 GOFLAGS=()
 LDFLAGS=""
 
@@ -76,3 +79,4 @@ go build \
 echo "Output:"
 echo "$OUTDIR/$FILENAME.so"
 echo "$OUTDIR/$FILENAME.pplugin"
+echo "$OUTDIR/resetscore.yml"
