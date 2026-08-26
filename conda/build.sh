@@ -1,5 +1,5 @@
 #!/bin/bash
-# build.sh - For Linux builds
+# !build.sh - For Linux builds
 
 set -ex
 
@@ -8,9 +8,9 @@ mkdir -p $PREFIX/bin
 mkdir -p $PREFIX
 
 # Copy the shared library and plugin file
-cp ResetScore.so $PREFIX/
-cp ResetScore.pplugin $PREFIX/
+cp resetscore.so $PREFIX/
+cp resetscore.pplugin $PREFIX/
 
 # Set proper permissions
-chmod 755 $PREFIX/ResetScore.so
-chmod 644 $PREFIX/ResetScore.pplugin
+chmod 755 $PREFIX/resetscore.so
+chmod 644 $PREFIX/resetscore.pplugin

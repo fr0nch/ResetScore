@@ -1,20 +1,14 @@
-### Собираем builder image (linux/amd64)
+### Сборка
+
+Нативно (нужен установленный Go и `jq`):
 ```sh
-docker build --platform linux/amd64 -t steamrt-go-builder -f Dockerfile .
+./build.sh [debug|release]
 ```
 
-### Запускаем сборку и получаем бинарник прямо в проект
+Через Docker (образ собирается автоматически при первом запуске):
 ```sh
-docker run --rm \
-  --platform linux/amd64 \
-  --user "$(id -u):$(id -g)" \
-  -e BIN_NAME=ResetScore.so \
-  -e BUILD_DEBUG=false \
-  -v "$(pwd):/app" \
-  -v "$(pwd)/../plg_utils:/plg_utils" \
-  -w /app \
-  steamrt-go-builder
+./build.sh [debug|release] --docker
 ```
 
-
+Результат в обоих случаях: `build/<mode>/resetscore.so` и `build/<mode>/resetscore.pplugin`.
 
