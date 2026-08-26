@@ -4,5 +4,5 @@ success_reset:
   uk: "{green}[RS] {default}Ваш рахунок зкинутий!"
 fail_reset:
   en: "{green}[RS] {default}You score already reseted!"
-  ru: "{green}[RS] {default}Ваш счет уже обнулен!"
+  ru: "{green}[RS] {default}Ваш счет уже обнулен! "
   uk: "{green}[RS] {default}Ваш рахунок вже зкинутий!"
