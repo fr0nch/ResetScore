@@ -1,5 +1,30 @@
 # Changelog
 
+## [1.0.9](https://github.com/fr0nch/ResetScore/compare/v1.0.8...v1.0.9) (2026-08-26)
+
+
+### Bug Fixes
+
+* Create build_and_release.yml ([3672c9f](https://github.com/fr0nch/ResetScore/commit/3672c9f675571a7fc0f965713abb4917cbbd639f))
+* remove builded ([a3897e0](https://github.com/fr0nch/ResetScore/commit/a3897e0c88002d82810183712c390f258818dc77))
+* test ([f6d37bb](https://github.com/fr0nch/ResetScore/commit/f6d37bbbae55b8b33b1b3e76c112d53bf27291c0))
+* test 2 ([f8ead29](https://github.com/fr0nch/ResetScore/commit/f8ead29a223c85cf511781b3b9ae3c94c5240eb2))
+* test 3 ([e817053](https://github.com/fr0nch/ResetScore/commit/e81705319931008ed3dccdbee9b06c86d8c17ec6))
+* update ([8c360ee](https://github.com/fr0nch/ResetScore/commit/8c360ee13ad870a8f61a1bcf17feb1914c47e95a))
+* update ([9a0e732](https://github.com/fr0nch/ResetScore/commit/9a0e73274b7fa2855863446d0fee259cf8bf85e8))
+* update ([bbacada](https://github.com/fr0nch/ResetScore/commit/bbacadaecdc31e52f34b17765b09e5de980d2898))
+* update CI ([c3ae07c](https://github.com/fr0nch/ResetScore/commit/c3ae07c96d78605737b610f9632d734d485a7a3d))
+* update CI ([b54b1bb](https://github.com/fr0nch/ResetScore/commit/b54b1bb6db75f5c9585119a6097e6ebcba360be9))
+* update CI ([4f1c1fc](https://github.com/fr0nch/ResetScore/commit/4f1c1fc0a27f75289c32b7c81a0710ec305eb67d))
+* update CI [#2](https://github.com/fr0nch/ResetScore/issues/2) ([d36c505](https://github.com/fr0nch/ResetScore/commit/d36c50558300c133079c8cba5fa0ddb84301be9d))
+* update CI [#3](https://github.com/fr0nch/ResetScore/issues/3) ([671e499](https://github.com/fr0nch/ResetScore/commit/671e499e48b453c1d9adc186188c09b77f14e4bf))
+* update s2sdk and add `m_iScore` ([625b858](https://github.com/fr0nch/ResetScore/commit/625b858b58e34951c7e0f51c67349a169e4c74c2))
+* update s2sdk and add `m_iScore` ([6ef8296](https://github.com/fr0nch/ResetScore/commit/6ef8296a6d222dd379516b39557efb4db60c6165))
+* update s2sdk to the latest version ([cd960df](https://github.com/fr0nch/ResetScore/commit/cd960dfc9b08c8f3c97f3db2b743fbb87ff0715c))
+* update s2sdk to the latest version ([3bbea1d](https://github.com/fr0nch/ResetScore/commit/3bbea1d1de30bb4c6906418310d29703e0289f80))
+* update s2sdk to the latest version ([449b56f](https://github.com/fr0nch/ResetScore/commit/449b56feef2dfc2af8aee4f2be84944d4d18734e))
+* update translations ([5e49f37](https://github.com/fr0nch/ResetScore/commit/5e49f37bd9d07da4455759543211913084d308ce))
+
 ## [1.0.10](https://github.com/fr0nch/ResetScore/compare/v1.0.9...v1.0.10) (2026-08-26)
 
 
